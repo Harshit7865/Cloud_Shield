@@ -108,4 +108,9 @@ Result on the simulated data: 510 valid events (+3 invalid, 1 duplicate removed)
 Scheduled/real-time ingestion (Lambda/EventBridge), per-user baselines, GeoIP lookup, labelled-dataset classifier, SSO login for the dashboard, approval-based remediation workflow.
 
 ## Screenshots
-Take screenshots of each page after running the app and save them in `docs/screenshots/`, then link them here.
+<img width="1905" height="1012" alt="Screenshot 2026-12-09 144028" src="https://github.com/user-attachments/assets/213a7563-fe88-4633-a0b5-4ef339b6d062" />
+<img width="1911" height="1013" alt="Screenshot 2026-12-09 144052" src="https://github.com/user-attachments/assets/9f41d953-3a7a-4f31-87f6-fa1b31252492" />
+<img width="1917" height="1006" alt="Screenshot 2026-12-09 144107" src="https://github.com/user-attachments/assets/5120622d-88ff-48fb-88cb-0fab2e5d6fed" />
+<img width="1917" height="1016" alt="Screenshot 2026-12-09 144121" src="https://github.com/user-attachments/assets/ade0e2b4-b6da-4621-b163-cc366d3aaadb" />
+<img width="1917" height="1016" alt="Screenshot 2026-12-09 144137" src="https://github.com/user-attachments/assets/73196a77-5e53-40f7-8786-1dfc8fe9cb4b" />
+<img width="1917" height="1018" alt="Screenshot 2026-12-09 144150" src="https://github.com/user-attachments/assets/75435899-cb65-4f79-81e7-f1b3e082c54b" />

@@ -1,0 +1,11 @@
+.env
+*.db
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+data/local_alerts.log
+*.pem
+*.csv.private
+.aws/
+models/*.pkl
